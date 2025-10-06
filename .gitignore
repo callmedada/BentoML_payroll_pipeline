@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.log
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# uv caches
+.uv/
+
+# BentoML store (local)
+/bentoml/*
+!/bentoml/README.md
+
+# Data and artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.parquet
+*.h5
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Build
+build/
+dist/
+__dist__/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Coverage / test
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Cache
+.cache/
+.mypy_cache/
+pytestdebug.log
